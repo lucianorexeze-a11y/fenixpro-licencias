@@ -5,6 +5,6 @@
   "size": 34450717,
   "notes": "Lo nuevo\n\nPerfiles en Acciones y Eventos\n\nSelector de \"Perfil activo\": cada perfil tiene sus propias acciones y eventos, y el activo es el que escucha el live.\nCrear perfil: \"Empezar vacío\" o \"Copiar el perfil actual\".\nEditar: cambiar el nombre o borrar el perfil.\nCompartir: genera un código FENIX-... con botón Copiar. No comparte tus teclas ni tus contraseñas.\nDescargar archivo .fenixperfil: igual que el código, pero además lleva tus imágenes y sonidos.\nImportar: desde un código o desde un archivo .fenixperfil.\nPegar código: te muestra qué acciones trae el perfil antes de agregarlo, y te avisa si le faltan imágenes o sonidos.\n\nEstilos del chat de Kick (Interacciones para Kick → Chat flotante)\n\nGalería con 12 diseños: Clásico, Burbujas, Neón, Tarjeta, Contorno, Pixel, Cristal, Terminal, Pastel, Cómic, Línea y Fuego.\nOpciones nuevas:\nLetra: 10 fuentes.\nAnimación de entrada: subir, deslizar, desde la derecha, rebote, zoom, aparecer suave o ninguna.\nColor de los nombres: el de cada usuario, todos iguales o arcoíris.\nMensajes nuevos arriba o abajo.\nAlinear a la izquierda o a la derecha.\nColor de fondo de los mensajes.\nFunciona en el chat de OBS, en el de adentro de FenixPro y en la ventana de Edge.",
   "mandatory": true,
-  "date": 1796159137784,
-  "sig": "johMed1f2w2ngG8VIgXrWixTaEbNbnhfzyBdgGofP0e2rSjF9qlT-M_Bf3Fqj7iLJI_p0j68sOm8nA9V-T0ZDA"
+  "date": 1796159150807,
+  "sig": "0zVzlIPyXYgQEKQpQdbUmUrz3zr6xxRZQbOb0sy8TSERNuCa8LIa5RBOTwpu-mQ2fu3dNU-6aNzlvHKljmfBAw"
 }
