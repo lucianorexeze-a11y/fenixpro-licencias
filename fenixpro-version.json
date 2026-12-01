@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.6/FenixPro-Setup-1.0.6.exe",
-  "sha256": "311fb253754a8edf6d2e41a1b730e88bfafb21e78908bf10c351b0ef62287586",
-  "size": 34450500,
+  "version": "1.0.7",
+  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.7/FenixPro-Setup-1.0.7.exe",
+  "sha256": "b39a42adf9e9f7fa3f3abbdfa9fde572a327d89ce3a437c1878fd96e631ed758",
+  "size": 34450717,
   "notes": "Lo nuevo\n\nPerfiles en Acciones y Eventos\n\nSelector de \"Perfil activo\": cada perfil tiene sus propias acciones y eventos, y el activo es el que escucha el live.\nCrear perfil: \"Empezar vacío\" o \"Copiar el perfil actual\".\nEditar: cambiar el nombre o borrar el perfil.\nCompartir: genera un código FENIX-... con botón Copiar. No comparte tus teclas ni tus contraseñas.\nDescargar archivo .fenixperfil: igual que el código, pero además lleva tus imágenes y sonidos.\nImportar: desde un código o desde un archivo .fenixperfil.\nPegar código: te muestra qué acciones trae el perfil antes de agregarlo, y te avisa si le faltan imágenes o sonidos.\n\nEstilos del chat de Kick (Interacciones para Kick → Chat flotante)\n\nGalería con 12 diseños: Clásico, Burbujas, Neón, Tarjeta, Contorno, Pixel, Cristal, Terminal, Pastel, Cómic, Línea y Fuego.\nOpciones nuevas:\nLetra: 10 fuentes.\nAnimación de entrada: subir, deslizar, desde la derecha, rebote, zoom, aparecer suave o ninguna.\nColor de los nombres: el de cada usuario, todos iguales o arcoíris.\nMensajes nuevos arriba o abajo.\nAlinear a la izquierda o a la derecha.\nColor de fondo de los mensajes.\nFunciona en el chat de OBS, en el de adentro de FenixPro y en la ventana de Edge.",
   "mandatory": true,
-  "date": 1796157823334,
-  "sig": "RxkMNtlll6idK3QAGQlFbZ3PJvLsMXkkAf81-IzeIfx-42dKORiqpr7ZTc_pKalJ2Owf_f9wB-ql6eTDWR0xAQ"
+  "date": 1796159137784,
+  "sig": "johMed1f2w2ngG8VIgXrWixTaEbNbnhfzyBdgGofP0e2rSjF9qlT-M_Bf3Fqj7iLJI_p0j68sOm8nA9V-T0ZDA"
 }
