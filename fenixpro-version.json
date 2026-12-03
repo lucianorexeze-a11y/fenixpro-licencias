@@ -5,6 +5,6 @@
   "size": 34854009,
   "notes": "═════════════ NOVEDADES 1.0.13 ═════════════\n- Se quitaron del menú \"Juegos\" y \"Mods de Juegos\" (desactivados por ahora).\n- El TTS que leía el chat (antes \"TTS Gratis\") ahora es \"TTS de Voz\" y es PRO:\n  sin licencia, la página muestra el candado y el chat (TikTok y Kick) no se lee en voz alta.\n- Kick > Overlays: nuevos banners \"SEGUIME EN\" con tus redes, para tener en pantalla.\n  · 9 modelos: Rey dorado, Slime, Órbita, Cyber HUD, Graffiti, Neón triángulo,\n    Astronauta, Hexágonos y Rayo eléctrico.\n  · Redes: TikTok, Kick, Twitch, YouTube, Instagram, Facebook, X y Discord (elegís cuáles y el orden).\n  · Texto de arriba y tu nombre editables, o un usuario por red que va rotando.\n  · Colores, tamaño, cursiva, animación de entrada, y \"siempre\" o \"cada X minutos por Y segundos\".\n  · Se pueden armar varios banners, cada uno con su enlace: /fenixpro/kick/redes/<id>\n",
   "mandatory": true,
-  "date": 1796281081565,
-  "sig": "w4t6dIxXTO7d9KEndPm-SPfu5G1LxDq5MO3_yjt8vv8vyicNyB3MRaXOI9oRfLM6kZQRvarPgsQyKmfvBGTNCA"
+  "date": 1796281131249,
+  "sig": "RwSiPvTGqIXxmrbHqHyGzf1eHmZaeumZCVu7TJZin3neMhZx5Cc937AiqR_vACzzfUuxhCd4ScxJoMFMOcpwCg"
 }
