@@ -5,6 +5,6 @@
   "size": 141101170,
   "notes": "═════════════ NOVEDADES 1.0.14 ═════════════\n- FenixPro ahora es un PROGRAMA de verdad: FenixPro.exe con su propia ventana, su icono en la\n  barra de tareas y su nombre en el Administrador de tareas. Ya no se abre dentro de Edge/Chrome,\n  así que cerrar o finalizar tu navegador no afecta a FenixPro.\n- Al cerrar la ventana se cierra todo FenixPro (el servidor se apaga solo y guarda todo).\n  Si \"Finalizás tarea\" de FenixPro, se cierra entero.\n- Atajos: F5 recarga, F11 pantalla completa. Los enlaces a páginas de internet se abren en tu navegador.\n- La primera vez puede volver a mostrar el aviso de novedades y el tema de la interfaz vuelve al\n  original (elegilo de nuevo y queda guardado).",
   "mandatory": true,
-  "date": 1796294746872,
-  "sig": "OPRQQQCGzy-R9nldAxSt5H7HiDECjL1xHaNLvQYcLIpqNhV6SrZMQNfV3jP4y8arBWPq50EADXIDrbaYTfWeCg"
+  "date": 1796294791275,
+  "sig": "fjBfGRYn_O536AAUw7Ne_3AIU6gB76FVvgMzCKoXPubLeA5Vrd5pXNLrLrtrdKSGo34ABUoIor1CQ_hORkXMDA"
 }
