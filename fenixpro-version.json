@@ -1,10 +1,10 @@
 {
-  "version": "1.0.19",
-  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.19/FenixPro-Setup-1.0.19.exe",
-  "sha256": "df5631d2857258002317d3d277a1d85fdd641cd3a6f801652191e5e1f21ccb55",
-  "size": 34921754,
-  "notes": "🚀 **¡NUEVA ACTUALIZACIÓN DE FENIX PRO!**\n\nYa está disponible una nueva versión con mejoras y funciones para ofrecerte una experiencia más rápida y estable.\n\n✨ **Novedades principales:**\n\n🔔 **Alertas instantáneas:** los regalos en combo y las alertas de sonido ahora se notifican al instante, sin esperas. \n\n🎵 **Modo ANTI COPYRIGHT:** nueva función para buscar versiones alternativas de canciones (Sped Up, Slowed, Nightcore, Instrumental, Karaoke y Sin Copyright), con opción de ajustar la velocidad para reducir posibles detecciones de copyright.\n\n🖥️ **Mejoras en OBS:** enlaces de pantalla optimizados para una conexión más estable. Si utilizás OBS, recordá volver a copiar y actualizar tus enlaces. ¡Los 69 enlaces fueron probados correctamente!\n\n💬 **Discord integrado:** ahora podés acceder al servidor y enviar sugerencias directamente desde el programa, con el nuevo botón **DISCORD**.\n\n⚙️ **Más control:** algunas funciones, como las alertas de regalos en combo, se pueden activar o desactivar desde *Mi cuenta*.\n\n🔥 **Actualizá FENIX PRO y disfrutá de todas las mejoras.**\n\n¡Gracias por seguir eligiéndonos!",
+  "version": "1.0.20",
+  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.20/FenixPro-Setup-1.0.20.exe",
+  "sha256": "bc4118b68a7a3748502b92940fae771f7af5a876a7d7c033c9ff7168836e159a",
+  "size": 34938876,
+  "notes": "🚀 **¡NUEVA ACTUALIZACIÓN DISPONIBLE!**\n\nLlegan nuevas funciones, diseños y mejoras para llevar tu experiencia al siguiente nivel. 🔥\n\n✨ **NOVEDADES PRINCIPALES**\n\n🎨 **Nuevos diseños**\n- 16 nuevos banners «Seguime en».\n- 16 nuevos diseños de «Ahora suena».\n- ¡Todos con animaciones!\n\n⚡ **Alertas más rápidas**\n- Los regalos en combo se notifican al instante.\n- Las alertas de sonido ya no esperan a otras.\n\n🎵 **Música ANTI COPYRIGHT**\n- Nueva función para buscar versiones Sped Up, Slowed, Nightcore, Instrumental, Karaoke y sin copyright.\n- Ajuste de velocidad de 1.1× a 1.25×.\n\n🔗 **Mejoras en OBS**\n- Enlaces optimizados para mayor compatibilidad.\n- Los 69 enlaces de pantalla fueron probados.\n- Compatible también con TikTok LIVE Studio mediante configuración.\n\n💬 **Discord integrado**\n- Servidor y sugerencias directamente desde el programa.\n- Nuevo botón de acceso en la parte superior derecha.\n\n🔥 **¡ACTUALIZÁ Y DISFRUTÁ TODAS LAS NOVEDADES!**\n\nGracias por seguir eligiéndonos. ❤️",
   "mandatory": true,
-  "date": 1796371714406,
-  "sig": "_kqnvtyox0bFs7q4j6R_6lDXJyHjyyD9SrIvdbYbwz_d2SnH0zaMmGxmzEavwiuYKYsN9EaDJRRkedJiVISUDA"
+  "date": 1796440603277,
+  "sig": "T92_b4TWQlSy2tMl-3kpUUDuk8jNjYWwFa5lSXybMxDXrXyUAqBPYzftBIwayQZXIyu5-ZjaN1MbGhgelH1sCg"
 }
