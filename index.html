@@ -238,7 +238,8 @@ let gT = setInterval(() => gShow((gi + 1) % G.length), 5000); gShow(0);
 const DEF = { whatsapp: '', paypal: { me: '' }, mp: { alias: '', links: {} }, prices: { dia: { usd: 2, ars: 2000 }, mes: { usd: 10, ars: 10000 }, anio: { usd: 80, ars: 80000 } }, note: 'Después de pagar, mandá el comprobante y tu ID de equipo por WhatsApp. Te respondemos con tu clave.' };
 const money = (n) => '$' + Number(n || 0).toLocaleString('es-AR');
 const PRO = ['Todo lo de la versión gratis', 'Kick: alertas, chat flotante y puntos del canal', 'Minecraft en vivo', 'Voces con IA y respuestas automáticas', 'Ruleta, estadísticas y herramientas del creador'];
-function wa(T, msg) { const n = String(T.whatsapp || '').replace(/\D/g, ''); return n ? `https://wa.me/${n}?text=${encodeURIComponent(msg)}` : ''; }
+function waNum(x) { let n = String(x || '').replace(/\D/g, '').replace(/^00/, ''); if (!n) return ''; if (n.startsWith('0')) n = n.slice(1); if (n.length === 10) n = '549' + n; else if (n.length === 12 && n.startsWith('54') && n[2] !== '9') n = '549' + n.slice(2); return n; }
+function wa(T, msg) { const n = waNum(T.whatsapp); return n ? `https://wa.me/${n}?text=${encodeURIComponent(msg)}` : ''; }
 function paint(T) {
   const P = T.prices || DEF.prices, plan = (k, nm, per, best, extra) => {
     const p = P[k] || {}, w = wa(T, `¡Hola! Quiero la licencia PRO de FenixPro (${nm}).`), mp = T.mp?.links?.[k], pp = T.paypal?.me ? `https://paypal.me/${String(T.paypal.me).replace(/^https?:\/\/(www\.)?paypal\.me\//, '')}/${p.usd || ''}USD` : '';
