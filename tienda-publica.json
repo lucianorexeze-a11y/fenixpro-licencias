@@ -1,0 +1,30 @@
+{
+  "whatsapp": "3874101351",
+  "paypal": {
+    "me": "Luciano Ezequiel Nuñez"
+  },
+  "mp": {
+    "alias": "",
+    "titular": "",
+    "links": {
+      "dia": "",
+      "mes": "",
+      "anio": ""
+    }
+  },
+  "prices": {
+    "dia": {
+      "usd": 2,
+      "ars": 4000
+    },
+    "mes": {
+      "usd": 10,
+      "ars": 15000
+    },
+    "anio": {
+      "usd": 80,
+      "ars": 85000
+    }
+  },
+  "note": "Después de pagar, mandá el comprobante y tu ID de equipo por WhatsApp. Te respondemos con tu clave."
+}
