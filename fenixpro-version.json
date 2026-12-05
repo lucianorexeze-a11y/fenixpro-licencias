@@ -1,10 +1,10 @@
 {
-  "version": "1.0.20",
-  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.20/FenixPro-Setup-1.0.20.exe",
-  "sha256": "bc4118b68a7a3748502b92940fae771f7af5a876a7d7c033c9ff7168836e159a",
-  "size": 34938876,
+  "version": "1.0.21",
+  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.21/FenixPro-Setup-1.0.21.exe",
+  "sha256": "539c0df4d6b6a3ec60e0a292e288246db0c3872d19c1113a2027f71e7eea31ca",
+  "size": 34945738,
   "notes": "🚀 **¡NUEVA ACTUALIZACIÓN DISPONIBLE!**\n\nLlegan nuevas funciones, diseños y mejoras para llevar tu experiencia al siguiente nivel. 🔥\n\n✨ **NOVEDADES PRINCIPALES**\n\n🎨 **Nuevos diseños**\n- 16 nuevos banners «Seguime en».\n- 16 nuevos diseños de «Ahora suena».\n- ¡Todos con animaciones!\n\n⚡ **Alertas más rápidas**\n- Los regalos en combo se notifican al instante.\n- Las alertas de sonido ya no esperan a otras.\n\n🎵 **Música ANTI COPYRIGHT**\n- Nueva función para buscar versiones Sped Up, Slowed, Nightcore, Instrumental, Karaoke y sin copyright.\n- Ajuste de velocidad de 1.1× a 1.25×.\n\n🔗 **Mejoras en OBS**\n- Enlaces optimizados para mayor compatibilidad.\n- Los 69 enlaces de pantalla fueron probados.\n- Compatible también con TikTok LIVE Studio mediante configuración.\n\n💬 **Discord integrado**\n- Servidor y sugerencias directamente desde el programa.\n- Nuevo botón de acceso en la parte superior derecha.\n\n🔥 **¡ACTUALIZÁ Y DISFRUTÁ TODAS LAS NOVEDADES!**\n\nGracias por seguir eligiéndonos. ❤️",
   "mandatory": true,
-  "date": 1796440622125,
-  "sig": "k47ge4qWYOLFl4tX2R47J_d7rFidIzRvM89fXMTa5FrgLjubY40ZYXC2kL0V_5SWCN--au_YTwmrzpU3OM9bBw"
+  "date": 1796494934202,
+  "sig": "ndVwDcPKGSk6LgFJihkfVx-4bVqS-ClcPmRx1RVmwPZwVZV8VzVHiFRFTax8VZXbL8t4GEIVikAB8D8R3j4CDA"
 }
