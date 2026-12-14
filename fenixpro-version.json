@@ -1,10 +1,10 @@
 {
-  "version": "1.0.21",
-  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.21/FenixPro-Setup-1.0.21.exe",
-  "sha256": "539c0df4d6b6a3ec60e0a292e288246db0c3872d19c1113a2027f71e7eea31ca",
-  "size": 34945738,
-  "notes": "🚀 **¡NUEVA ACTUALIZACIÓN DISPONIBLE!**\n\nLlegan nuevas funciones, diseños y mejoras para llevar tu experiencia al siguiente nivel. 🔥\n\n✨ **NOVEDADES PRINCIPALES**\n\n🎨 **Nuevos diseños**\n- 16 nuevos banners «Seguime en».\n- 16 nuevos diseños de «Ahora suena».\n- ¡Todos con animaciones!\n\n⚡ **Alertas más rápidas**\n- Los regalos en combo se notifican al instante.\n- Las alertas de sonido ya no esperan a otras.\n\n🎵 **Música ANTI COPYRIGHT**\n- Nueva función para buscar versiones Sped Up, Slowed, Nightcore, Instrumental, Karaoke y sin copyright.\n- Ajuste de velocidad de 1.1× a 1.25×.\n\n🔗 **Mejoras en OBS**\n- Enlaces optimizados para mayor compatibilidad.\n- Los 69 enlaces de pantalla fueron probados.\n- Compatible también con TikTok LIVE Studio mediante configuración.\n\n💬 **Discord integrado**\n- Servidor y sugerencias directamente desde el programa.\n- Nuevo botón de acceso en la parte superior derecha.\n\n🔥 **¡ACTUALIZÁ Y DISFRUTÁ TODAS LAS NOVEDADES!**\n\nGracias por seguir eligiéndonos. ❤️",
+  "version": "1.0.22",
+  "url": "https://github.com/lucianorexeze-a11y/fenixpro-licencias/releases/download/v1.0.22/FenixPro-Setup-1.0.22.exe",
+  "sha256": "be2950d681d19e1dfaf351585ae6591e331a25cb6335f46d4bfe41f2a0f3baff",
+  "size": 35064078,
+  "notes": "🚀 **¡NUEVA ACTUALIZACIÓN DE FENIXPRO!**\n\nSeguimos mejorando la aplicación para ofrecerte una experiencia más completa, cómoda e interactiva en tus directos.\n\n🟢 **Novedades de esta actualización:**\n\n- **Exclusivo para Kick:** interfaz optimizada y enfocada en esta plataforma.\n- **Nuevo menú de inicio:** acceso directo a las principales herramientas.\n- **Ruleta mejorada:** sección independiente, vista previa en tiempo real y botones de simulación.\n- **Tiros automáticos:** los KICKs, las suscripciones y las suscripciones regaladas otorgan giros gratuitos. Por defecto, cada 100 KICKs equivale a un giro.\n- **Mejor integración con OBS:** la ruleta se adapta automáticamente al tamaño de la fuente.\n- **Notificaciones en pantalla:** avisos de tiros obtenidos, puntos insuficientes, tiempos de espera y ruleta cerrada.\n- **Funciones disponibles:** acciones, overlays, alertas, voces, Minecraft, música, reloj extensible y mucho más.\n\n🔥 **Más interacción, mayor comodidad y una experiencia renovada para tus streams.**\n\nGracias por seguir confiando en FenixPro.\n\n**FENIXPRO | Llevá tus directos al siguiente nivel.**",
   "mandatory": true,
-  "date": 1796499667156,
-  "sig": "_Ju_2w7M2Tr4A_e80H3gatX3qUXwXs4g_2A26HQVpVmbE5ZnNNO5wJrfvd5drlScETZMSBE_KMjlKi1NVY8tAg"
+  "date": 1797244041972,
+  "sig": "bOQNto6nGLAV_OszlJkvNK3MLAD5i6uTXAF1D8zVfH3jkJvRf3YensyzfbJ6RsDjBRl5m2Vk93XXMdy9cCxFBg"
 }
