@@ -5,6 +5,6 @@
   "size": 35065215,
   "notes": "# 🔥 FENIXPRO | NUEVA ACTUALIZACIÓN\n\n¡Seguimos evolucionando! Esta nueva actualización incorpora importantes mejoras, nuevas funcionalidades y optimizaciones para ofrecer una experiencia más completa, estable y profesional a nuestros streamers.\n\n## 🟩 FENIXPRO AHORA ES 100% KICK\n\n- Se eliminó la conexión con TikTok y la sección de Superposiciones.\n- Interfaz más limpia, intuitiva y enfocada exclusivamente en Kick.\n- Acceso directo a Overlays, Ruleta, Reloj extensible, Música, Alertas y Estadísticas desde el panel de inicio.\n\n## 🎡 RULETA COMPLETAMENTE RENOVADA\n\n- Nueva sección exclusiva con vista previa en tiempo real, tal como se visualiza en OBS.\n- Simulador integrado para probar giros, KICKs, suscripciones y suscripciones regaladas sin utilizar comandos.\n- Sistema de giros gratuitos mediante donaciones y suscripciones.\n- Adaptación automática al tamaño de la fuente de OBS, evitando recortes visuales.\n- Notificaciones en pantalla que indican quién recibió giros gratuitos o por qué no pudo participar.\n\n## 🛡️ SEGURIDAD Y ESTABILIDAD\n\n- Corrección de la pérdida de licencias PRO durante las actualizaciones.\n- Sistema de actualización y reinicio automático optimizado.\n- Eliminación de ventanas duplicadas",
   "mandatory": true,
-  "date": 1797347590540,
-  "sig": "Vyv3Hbyo4uix5k6DZbn3eXYbzAmIt9GTrwJox205tMHCao5rhtqja3VZ8uzHcsWe2y9tx2sORxKdLNoGd5diBQ"
+  "date": 1797347606683,
+  "sig": "T163rIT_VKJn4sWtrX17NV0kbBlWn0ajuN6eWYOOVrd2EXR4yRhWm5nl8eEY6S75_qURtyOEaRqoVNeNAm_GAQ"
 }
